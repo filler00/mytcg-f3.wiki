@@ -1,4 +1,3 @@
-#File Structure (and MVC) Explained
 The files and code within MyTCG-f3 are organized in an MVC-like structure. If you're not familiar with MVC, this may be a bit disorienting at first! But this is important because it allows you to organize your code in a logical, modular way, and will make everything much easier to maintain in the long run.
 
 ## File Tree Overview
