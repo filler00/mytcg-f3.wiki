@@ -5,8 +5,8 @@ The files and code within MyTCG-f3 are organized in an MVC-like structure. If yo
   * **controllers** - All application logic
   * **models** - All database logic
   * **plugins** - All plugin files
-  * **templates** - Your layout templates
-  * **views** - Content for each view (or page) of your website
+  * **templates** - HTML for your layout templates
+  * **views** - HTML and content for each view (or page) of your website
   * **www** - Static pages that don't require custom database or application logic
 * **assets** - Static asset files (css, js, images)
   * css
