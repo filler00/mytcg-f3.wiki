@@ -53,10 +53,9 @@ The files and code within MyTCG-f3 are organized in an [MVC](https://en.wikipedi
   * css
   * js
   * img
-* **lib** - Source code for the Fat Free Framework
 * **logs** - Your players' logs are stored here!
 * **tmp** - Temporary storage and cache for your website
-* **vendor** - Source code for other, non-F3 libraries
+* **vendor** - PHP libraries used by MyTCG-f3 (F3, Swift Mailer)
 * _bootstrap.php_ - Handles the default routing behaviors of MyTCG-f3
 * _config.ini_ - Customize and configure your MyTCG-f3 instance here
 * _index.php_ - Loads and runs your MyTCG-f3 website
