@@ -53,7 +53,8 @@ The files and code within MyTCG-f3 are organized in an [MVC](https://en.wikipedi
   * css
   * js
   * img
-* **logs** - Your players' logs are stored here!
+* **storage**
+  * **logs** - Your players' logs are stored here!
 * **tmp** - Temporary storage and cache for your website
 * **vendor** - PHP libraries used by MyTCG-f3 (F3, Swift Mailer)
 * _bootstrap.php_ - Handles the default routing behaviors of MyTCG-f3
