@@ -22,6 +22,8 @@ This Quick Start guide will show you how to set up a simple "Hello World" page i
 **2. Create a Controller for your View**
 `app/controllers/HelloController.php`
 ```php
+<?php
+
 class HelloController extends Controller {
 
 public function index()
