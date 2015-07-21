@@ -4,7 +4,7 @@ Everything you need to know to start using MyTCG-f3! Since it's built on top of 
 * [File Structure (and MVC) Explained](#file-structure-and-mvc-explained)
   * [File Tree Overview](#file-tree-overview)
 * [Essential Concepts](#essential-concepts)
-  * [config.ini](#config-ini)
+  * [config.ini](#configini)
   * [Templates](#templates)
   * [Views](#views)
   * [Controllers](#controllers)
