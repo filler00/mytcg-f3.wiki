@@ -33,7 +33,33 @@ The files and code within MyTCG-f3 are organized in an [MVC](https://en.wikipedi
 * _index.php_ - Loads and runs your MyTCG-f3 website
 
 ## Quick Start
-The only areas that are *really* essential in order to use MyTCG-f3 are the following:
+This Quick Start guide will show you how to set up a simple "Hello World" page in MyTCG-f3.
+
+**1. Create a new View file**
+`app/views/hello.htm`
+```html
+<p>Hello, {{ @name }}.</p>
+```
+
+**2. Create a Controller for your View**
+`app/controllers/HelloController.php`
+```php
+class HelloController extends Controller {
+
+public function index()
+{
+	$this->f3->set('name','World'); // stores "World" in the @name variable
+
+	$this->f3->set('content','app/views/hello.htm'); // loads the hello.htm view
+	echo Template::instance()->render('app/templates/default.htm'); // loads the default.htm layout
+}
+```
+
+**3. That's it!**
+Navigate to `http://yourtcg.com/hello` in your browser. You should see "Hello, World." printed to the screen.
+
+## Essential Concepts
+The only areas that are *really* important to understand in order to use MyTCG-f3 are the following:
 
 1. `config.ini`
 2. Templates
