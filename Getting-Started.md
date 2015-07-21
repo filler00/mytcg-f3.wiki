@@ -1,36 +1,14 @@
 Everything you need to know to start using MyTCG-f3! Since it's built on top of the Fat-Free Framework, you would also benefit greatly from reading through the [F3 docs](http://fatfreeframework.com/user-guide)!
 
-* File Structure (and MVC) Explained
-  * File Tree Overview
-* Quick Start
-  * config.ini
-  * Templates
-  * Views
-  * Controllers
-  * WWW
-
-## File Structure (and MVC) Explained
-The files and code within MyTCG-f3 are organized in an [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)-like structure. If you're not familiar with MVC, this may be a bit disorienting at first! But this is important because it allows you to organize your code in a logical, modular way, which ultimately makes everything much easier to maintain in the long run.
-
-### File Tree Overview
-* **app**
-  * **controllers** - All application logic
-  * **models** - All database logic
-  * **plugins** - All plugin files
-  * **templates** - HTML for your website layout and email templates
-  * **views** - HTML and content for each view (or page) of your website
-  * **www** - Static pages that don't require custom database or application logic
-* **assets** - Static asset files (css, js, images)
-  * css
-  * js
-  * img
-* **lib** - Source code for the Fat Free Framework
-* **logs** - Your players' logs are stored here!
-* **tmp** - Temporary storage and cache for your website
-* **vendor** - Source code for other, non-F3 libraries
-* _bootstrap.php_ - Handles the default routing behaviors of MyTCG-f3
-* _config.ini_ - Customize and configure your MyTCG-f3 instance here
-* _index.php_ - Loads and runs your MyTCG-f3 website
+* [Quick Start](#quick-start)
+* [File Structure (and MVC) Explained](#file-structure-and-mvc-explained)
+  * [File Tree Overview](#file-tree-overview)
+* [Essential Concepts](#essential-concepts)
+  * [config.ini](#config-ini)
+  * [Templates](#templates)
+  * [Views](#views)
+  * [Controllers](#controllers)
+  * [WWW](#www)
 
 ## Quick Start
 This Quick Start guide will show you how to set up a simple "Hello World" page in MyTCG-f3.
@@ -57,6 +35,29 @@ public function index()
 
 **3. That's it!**
 Navigate to `http://yourtcg.com/hello` in your browser. You should see "Hello, World." printed to the screen.
+
+## File Structure (and MVC) Explained
+The files and code within MyTCG-f3 are organized in an [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)-like structure. If you're not familiar with MVC, this may be a bit disorienting at first! But this is important because it allows you to organize your code in a logical, modular way, which ultimately makes everything much easier to maintain in the long run.
+
+### File Tree Overview
+* **app**
+  * **controllers** - All application logic
+  * **models** - All database logic
+  * **plugins** - All plugin files
+  * **templates** - HTML for your website layout and email templates
+  * **views** - HTML and content for each view (or page) of your website
+  * **www** - Static pages that don't require custom database or application logic
+* **assets** - Static asset files (css, js, images)
+  * css
+  * js
+  * img
+* **lib** - Source code for the Fat Free Framework
+* **logs** - Your players' logs are stored here!
+* **tmp** - Temporary storage and cache for your website
+* **vendor** - Source code for other, non-F3 libraries
+* _bootstrap.php_ - Handles the default routing behaviors of MyTCG-f3
+* _config.ini_ - Customize and configure your MyTCG-f3 instance here
+* _index.php_ - Loads and runs your MyTCG-f3 website
 
 ## Essential Concepts
 The only areas that are *really* important to understand in order to use MyTCG-f3 are the following:
