@@ -6,6 +6,7 @@
     * [[File Structure (and MVC) Explained|Overview#file-structure-and-mvc-explained]]
     * [[Essential Concepts|Overview#essential-concepts]]
 * Using MyTCG-f3
+  * Configuration
   * Front-end
   * Admin Control Panel
   * Plugins
