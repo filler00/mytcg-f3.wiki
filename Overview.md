@@ -20,9 +20,12 @@ This Quick Start guide will show you how to set up a simple "Hello World" page i
 ```
 
 **2. Create a Controller for your View**
-`app/controllers/HelloController.php`
+`app/controllers/local/HelloController.php`
 ```php
 <?php
+namespace Controllers/Local;
+
+use Template;
 
 class HelloController extends Controller {
 
@@ -44,7 +47,11 @@ The files and code within MyTCG-f3 are organized in an [MVC](https://en.wikipedi
 ### File Tree Overview
 * **app**
   * **controllers** - All application logic
+    * core - Default MyTCG-f3 controllers
+    * local - Custom and/or extended controllers
   * **models** - All database logic
+    * core - Default MyTCG-f3 models
+    * local - Custom and/or extended models
   * **plugins** - All plugin files
   * **templates** - HTML for your website layout and email templates
   * **views** - HTML and content for each view (or page) of your website
@@ -54,7 +61,10 @@ The files and code within MyTCG-f3 are organized in an [MVC](https://en.wikipedi
   * js
   * img
 * **storage**
-  * **logs** - Your players' logs are stored here!
+  * **backups** - Backups of your database are stored here
+  * **logs** - Your players' logs are stored here
+  * **jig** - Jig database
+    * games - Game configuration and data
 * **tmp** - Temporary storage and cache for your website
 * **vendor** - PHP libraries used by MyTCG-f3 (F3, Swift Mailer)
 * _bootstrap.php_ - Handles the default routing behaviors of MyTCG-f3
@@ -121,10 +131,16 @@ Your controllers are your application logic - ie. tasks such as form processing,
 
 In most frameworks, you need to define routes (routes are basically URLs for your various website pages), and then point those routes to the appropriate controller and/or view to process the request. In MyTCG-f3, the routing logic is automatically handled for you, so all you need to do is create your controllers and views. 
 
-For example, if you wanted to create a page that loads when someone visits the `/members` URI, you would just need to create a file called **MembersController.php** in your **controllers** directory containing the following code:
+For example, if you wanted to create a page that loads when someone visits the `/members` URI, you would just need to create a file called **MembersController.php** in your **app/controllers/local** directory containing the following code:
 
 ```php
 <?php
+namespace Controllers/Local; // Tells the script that we are making a custom (local) controller
+
+use Controllers/Core/Controller; // Tells the script that we want to use the default MyTCG-f3 base Controller
+use Models/Core/Members; // Tells the script to use the core Members model for "new Members(...)" in the code below
+use Template; // Tells the script to use the Fat-Free Framework template language to display the page
+
 class MembersController extends Controller {
 
 public function index()
