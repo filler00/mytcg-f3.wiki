@@ -23,7 +23,7 @@ This Quick Start guide will show you how to set up a simple "Hello World" page i
 `app/controllers/local/HelloController.php`
 ```php
 <?php
-namespace Controllers/Local;
+namespace Controllers\Local;
 
 use Template;
 
