@@ -135,10 +135,10 @@ For example, if you wanted to create a page that loads when someone visits the `
 
 ```php
 <?php
-namespace Controllers/Local; // Tells the script that we are making a custom (local) controller
+namespace Controllers\Local; // Tells the script that we are making a custom (local) controller
 
-use Controllers/Core/Controller; // Tells the script that we want to use the default MyTCG-f3 base Controller
-use Models/Core/Members; // Tells the script to use the core Members model for "new Members(...)" in the code below
+use Controllers\Core\Controller; // Tells the script that we want to use the default MyTCG-f3 base Controller
+use Models\Core\Members; // Tells the script to use the core Members model for "new Members(...)" in the code below
 use Template; // Tells the script to use the Fat-Free Framework template language to display the page
 
 class MembersController extends Controller {
@@ -162,6 +162,8 @@ public function index()
 	****************/
 	$this->f3->set('content','app/views/members.htm');
 	echo Template::instance()->render('app/templates/default.htm');
+}
+
 }
 ``` 
 
