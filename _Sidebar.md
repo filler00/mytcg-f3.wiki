@@ -24,7 +24,7 @@
     * Logging
     * Emails
     * Card Randomizers
-  * Plugins
+  * [[Plugins|Creating Plugins]]
 * Miscellaneous
   * [[Contribute]]
   * [[Migrate from the Original MyTCG]]
